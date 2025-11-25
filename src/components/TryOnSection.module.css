@@ -1,0 +1,14 @@
+/* Try-On Section Minimal Styling */
+.try-on-section {
+  border: 1px solid #ddd !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+.try-on-section .card-header {
+  border-bottom: none !important;
+}
+
+.try-on-section .card-body {
+  border-top: 1px solid #ddd;
+}

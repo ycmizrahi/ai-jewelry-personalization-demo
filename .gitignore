@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+build/
+*.local
+
+# Environment files (may contain API keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Claude Code local settings
+.claude/
+
+# Vite cache
+.vite/
+
+# Test coverage
+coverage/
+
+# Misc
+*.log
+*.tmp
+*.temp
+
+# Screenshots (may contain sensitive info)
+SCR-*.png
+SCR-*.jpeg
+SCR-*.jpg
+Screenshot*.png
